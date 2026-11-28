@@ -547,3 +547,4 @@
 2026-11-27 13:13:20 | found=45 duplicates=14 already_sent=4 batch=10 sent=10 failed=0 discarded=17 pending_retry=0 filtered=0 invalid_channels=4
 2026-11-27 23:49:29 | found=52 duplicates=14 already_sent=4 batch=10 sent=10 failed=0 discarded=24 pending_retry=0 filtered=0 invalid_channels=4
 2026-11-28 08:32:16 | found=22 duplicates=5 already_sent=5 batch=10 sent=10 failed=0 discarded=2 pending_retry=0 filtered=0 invalid_channels=4
+2026-11-28 17:54:00 | found=45 duplicates=10 already_sent=5 batch=10 sent=10 failed=0 discarded=20 pending_retry=0 filtered=0 invalid_channels=4

@@ -610,3 +610,4 @@
 2026-12-26 01:52:05 | found=11 duplicates=1 already_sent=1 batch=9 sent=9 failed=0 discarded=0 pending_retry=0 filtered=0 invalid_channels=3
 2026-12-26 10:43:06 | found=20 duplicates=5 already_sent=3 batch=10 sent=10 failed=0 discarded=2 pending_retry=0 filtered=0 invalid_channels=3
 2026-12-26 17:56:43 | found=16 duplicates=1 already_sent=0 batch=10 sent=10 failed=0 discarded=5 pending_retry=0 filtered=0 invalid_channels=3
+2026-12-26 22:31:16 | found=32 duplicates=7 already_sent=3 batch=10 sent=10 failed=0 discarded=12 pending_retry=0 filtered=0 invalid_channels=3
